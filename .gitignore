@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+#ignore the data directory which contains the downloaded audio files and transcripts
+data/raw/audio/
+data/raw/text/
+*.wav
