@@ -209,4 +209,4 @@ __marimo__/
 #ignore the data directory which contains the downloaded audio files and transcripts
 data/raw/audio/
 data/raw/text/
-*.wav
+*.wav*.pkl
