@@ -210,3 +210,6 @@ __marimo__/
 data/raw/audio/
 data/raw/text/
 *.wav*.pkl
+notebook/whisper-finetuned/
+notebook/best_model/
+*.pkl
